@@ -1,1 +1,2 @@
-* [Functions](#functions)
+* [Functions](https://github.com/RIDE-2DAY/DissolvePlayerScreen/wiki/Documentation#functions)
+  * [DissolvePlayerScreen](https://github.com/RIDE-2DAY/DissolvePlayerScreen/wiki/Documentation#dissolveplayerscreenplayerid-init_color-end_color-funcresponse_funci--no_fade_response)

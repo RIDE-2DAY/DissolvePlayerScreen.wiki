@@ -79,7 +79,7 @@ YCMD:checkmyself(playerid, params[], help)
 {
     if(IsPlayerScreenDissolving(playerid))
     {
-        SendClientMessage(playerid, -1, "You screen is in a transition.");
+        SendClientMessage(playerid, -1, "Your screen is in a transition.");
     }
     return 1;
 }

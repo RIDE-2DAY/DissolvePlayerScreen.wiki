@@ -1,4 +1,3 @@
-### Functions
 ##### DissolvePlayerScreen`(playerid, init_color, end_color, Func:response_func<i> = NO_TRANSITION_RESPONSE)`
 Used to dissolve player's screen from a color to another.
 * _playerid_ - The ID of the player who will have the screen dissolved.
@@ -23,7 +22,7 @@ Fade_OnPlayerConnect(playerid)
     DissolvePlayerScreen(playerid, 0x000000FF, 0x00000000);
 }
 ```
-
+---
 ##### DissolvePlayerScreenToBlack`(playerid, Func:response_func<i> = NO_TRANSITION_RESPONSE)`
 Used to dissolve player's screen from blank (transparent) to black.
 * _playerid_ - The ID of the player who will have the screen dissolved.
@@ -45,7 +44,7 @@ Fade_OnPlayerConnect(playerid)
     SendClientMessage(playerid, -1, "The transition is complete, your screen is black.");
 }
 ```
-
+---
 ##### DissolvePlayerScreenToBlank`(playerid, Func:response_func<i> = NO_TRANSITION_RESPONSE)`
 Used to dissolve player's screen from black to blank (transparent).
 * _playerid_ - The ID of the player who will have the screen dissolved.

@@ -70,3 +70,17 @@ ReturnToBlank(playerid)
     SendClientMessage(playerid, -1, "The transition is complete, your screen is transparent.");
 }
 ```
+---
+##### IsPlayerScreenDissolving`(playerid)`
+Checks if player's screen is in a transition.
+* _playerid_ - The ID of the player to check.
+```pawn
+YCMD:checkmyself(playerid, params[], help)
+{
+    if(IsPlayerScreenDissolving(playerid))
+    {
+        SendClientMessage(playerid, -1, "You screen is in a transition.");
+    }
+    return 1;
+}
+```

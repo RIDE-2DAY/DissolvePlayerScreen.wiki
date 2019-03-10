@@ -1,3 +1,4 @@
 * [DissolvePlayerScreen](https://github.com/RIDE-2DAY/DissolvePlayerScreen/wiki/Documentation#dissolveplayerscreenplayerid-init_color-end_color-funcresponse_funci--no_fade_response)
 * [DissolvePlayerScreenToBlack](https://github.com/RIDE-2DAY/DissolvePlayerScreen/wiki/Documentation#dissolveplayerscreentoblackplayerid-funcresponse_funci--no_transition_response)
 * [DissolvePlayerScreenToBlank](https://github.com/RIDE-2DAY/DissolvePlayerScreen/wiki/Documentation#dissolveplayerscreentoblankplayerid-funcresponse_funci--no_transition_response)
+* [IsPlayerScreenDissolving](https://github.com/RIDE-2DAY/DissolvePlayerScreen/wiki/Documentation#isplayerscreendissolvingplayerid)
